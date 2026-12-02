@@ -8,7 +8,21 @@ schema: spec-driven
 #   context: |
 #     Designs and tasks must cover Windows, macOS, and Linux
 #     Write all artifacts in English 
-
+context: |
+  Work in one file at the time, 
+    example: write proposal.md, read only other files if needed.
+  Work in one file at the time, 
+    example: write design.md, read only other files if needed. 
+  Work in one file at the time,  
+    example: write tasks.md, read only other files if needed. 
+  Have a plan.md file so from one step finished, you can start with the next step.
+  Update plan.md every step, append the next step.
+  Use numerical and mnemonic name for files, 
+    example: 
+      - proposal: p-001-add-product.md, 
+      - design: d-001-add-product-ok.md
+      - task: t-001-add-product-ok.md
+  
 # Per-artifact rules (optional)
 # Add custom rules for specific artifacts.
 # Example:
@@ -18,8 +32,15 @@ schema: spec-driven
 #       - Always state what is out of scope
 #     tasks:
 #       - Break tasks into chunks of max 1 hours
+proposal: 
+  - keep proposals under 300 words
+  - allways state what if out of scope in plan.md
+tasks:
+  - break tasks into simplest possible executable function or command execution.
+  - write acceptance test for each task GIVEN WHEN THEN format.
+  - do just one task at the time, if there is something new to do, write it into new other tasks.
 
-# Per-operation guidance (optional)
+  # Per-operation guidance (optional)
 # Add advisory guidance for how apply and archive work should be conducted.
 # This is separate from artifact rules above.
 # Example:
@@ -30,3 +51,11 @@ schema: spec-driven
 #     archive:
 #       guidance:
 #         - Summarize the archive outcome before finishing
+operations:
+  apply:
+    guidance:
+      - Keep test summaries concise
+  archive:
+    guidance:
+      - Summarize the archive outcome before finishing
+
