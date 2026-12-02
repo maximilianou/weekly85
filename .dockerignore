@@ -1,9 +1,35 @@
-node_modules
-npm-debug.log
+# Dependencies
+/node_modules
+/npm-debug.log
+
+# Build outputs
+/dist
+/build
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+
+# Docker
+.dockerignore
 .git
 .gitignore
 README.md
-.env
-.nyc_output
-coverage
-.nyc_output
+LICENSE
+TODO.md
+.env.example
