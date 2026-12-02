@@ -9,6 +9,7 @@ schema: spec-driven
 #     Designs and tasks must cover Windows, macOS, and Linux
 #     Write all artifacts in English 
 context: |
+  The main pi instance must understando what to do, and execute every step in a new pi subagent.
   Work in one file at the time, 
     example: write proposal.md, read only other files if needed.
   Work in one file at the time, 
